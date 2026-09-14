@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- 流光标题SVG 色彩循环 -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&duration=4000&pause=1000&width=420&height=60&lines=段游孤独一生;Code+wanderer·独行代码行者&color=00F0FF&vCenter=true&multiline=true" alt="title">
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&duration=4000&pause=1000&width=420&height=60&lines=段游孤独一生&color=00F0FF&vCenter=true&multiline=true" alt="title">
 
 <br>
 
