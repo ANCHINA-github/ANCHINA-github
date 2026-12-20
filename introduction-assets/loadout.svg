@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="stackTitle stackDesc">
+  <title id="stackTitle">我的装备 · 四个会动的技术模块</title>
+  <desc id="stackDesc">四宫格装备面板：HTML / CSS / JS 负责前端界面与交互，画面是一页正在逐渐搭建的网页；Python 负责自动化脚本与数据处理，画面是运行中的终端；SQL 负责数据库设计与查询，画面是一张逐行扫描的数据表；C 负责底层原理与基础，画面是随指针跳动的内存格。</desc>
+  <defs>
+    <clipPath id="stackRound"><rect width="1200" height="700" rx="30"/></clipPath>
+    <pattern id="stackDots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#90A8CC" fill-opacity=".14"/>
+    </pattern>
+    <linearGradient id="cardFill" x1="0" y1="0" x2="540" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#101C30"/>
+      <stop offset="1" stop-color="#0A1322"/>
+    </linearGradient>
+    <filter id="amberGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <clipPath id="browserClip"><rect x="366" y="100" width="132" height="94" rx="7"/></clipPath>
+    <clipPath id="tableClip"><rect x="357" y="81" width="148" height="114" rx="9"/></clipPath>
+  </defs>
+  <style><![CDATA[
+    .mono{font-family:ui-monospace,'SFMono-Regular','Cascadia Code',Consolas,'Liberation Mono',Menlo,monospace}
+    .sans{font-family:'Inter','SF Pro Display','PingFang SC','Microsoft YaHei','Noto Sans SC','Noto Sans CJK SC',sans-serif}
+    .grow{transform-box:fill-box;transform-origin:left center;animation:grow 4.8s ease-in-out infinite}
+    .g2{animation-delay:.12s}.g3{animation-delay:.24s}.g4{animation-delay:.34s}.g5{animation-delay:.44s}
+    .blink{animation:blink 1.05s steps(1,end) infinite}
+    .scan{animation:scanRow 5.4s ease-in-out infinite}
+    .ptr{animation:hop 5.8s ease-in-out infinite}
+    @keyframes grow{0%,7%{transform:scaleX(.06);opacity:.15}34%,83%{transform:scaleX(1);opacity:1}100%{transform:scaleX(.06);opacity:.15}}
+    @keyframes blink{0%,48%{opacity:1}49%,96%{opacity:0}97%,100%{opacity:1}}
+    @keyframes scanRow{0%,21%{transform:translateY(0);opacity:.95}25%,45%{transform:translateY(18px);opacity:.95}49%,69%{transform:translateY(36px);opacity:.95}73%,96%{transform:translateY(54px);opacity:.95}100%{transform:translateY(0);opacity:0}}
+    @keyframes hop{0%,13%{transform:translateX(0)}24%,38%{transform:translateX(39px)}49%,62%{transform:translateX(78px)}73%,87%{transform:translateX(39px)}100%{transform:translateX(0)}}
+    @media (prefers-reduced-motion:reduce){.grow,.blink,.scan,.ptr{animation:none!important}}
+  ]]></style>
+
+  <g clip-path="url(#stackRound)">
+    <rect width="1200" height="700" fill="#070D18"/>
+    <rect width="1200" height="700" fill="url(#stackDots)"/>
+    <circle cx="120" cy="30" r="270" fill="#C8FF62" opacity=".035"/>
+    <circle cx="1090" cy="680" r="270" fill="#7EA6FF" opacity=".06"/>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="698.5" rx="29.25" fill="none" stroke="#FFFFFF" stroke-opacity=".09" stroke-width="1.5"/>
+
+  <!-- ░░ CARD 01 / INTERFACE ░░ -->
+  <g transform="translate(48 48)">
+    <rect width="540" height="270" rx="22" fill="url(#cardFill)" stroke="#FFFFFF" stroke-opacity=".105"/>
+    <rect x="32" y="32" width="4" height="15" rx="2" fill="#FF9A76"/>
+    <text x="46" y="44.5" class="mono" font-size="12" font-weight="600" letter-spacing="1.8" fill="#FF9A76">MODULE 01 / INTERFACE</text>
+    <text x="32" y="106" class="sans" font-size="30" font-weight="800" letter-spacing=".2" fill="#F4F8FE">HTML / CSS / JS</text>
+    <text x="32" y="145" class="sans" font-size="21" font-weight="700" fill="#FF9A76">前端 · 界面与交互</text>
+    <text x="32" y="190" class="sans" font-size="17" fill="#A2B3CC">布局、交互、视觉，</text>
+    <text x="32" y="218" class="sans" font-size="17" fill="#A2B3CC">把想法放到屏幕上。</text>
+
+    <!-- a miniature page assembling itself -->
+    <g>
+      <circle cx="425" cy="135" r="100" fill="#FF9A76" opacity=".035"/>
+      <rect x="366" y="78" width="132" height="118" rx="12" fill="#101A2B" stroke="#FF9A76" stroke-opacity=".62" stroke-width="1.4"/>
+      <line x1="367" y1="99" x2="497" y2="99" stroke="#FF9A76" stroke-opacity=".24"/>
+      <circle cx="378" cy="88.5" r="2.4" fill="#FF9A76"/>
+      <circle cx="386.5" cy="88.5" r="2.4" fill="#FF9A76" opacity=".55"/>
+      <circle cx="395" cy="88.5" r="2.4" fill="#FF9A76" opacity=".28"/>
+      <rect x="444" y="86" width="41" height="5" rx="2.5" fill="#FF9A76" opacity=".25"/>
+      <g clip-path="url(#browserClip)">
+        <rect class="grow g1" x="377" y="111" width="76" height="30" rx="5" fill="#FF9A76" fill-opacity=".9"/>
+        <rect class="grow g2" x="459" y="111" width="29" height="30" rx="5" fill="#FF9A76" fill-opacity=".18" stroke="#FF9A76" stroke-opacity=".48"/>
+        <rect class="grow g3" x="377" y="152" width="49" height="7" rx="3.5" fill="#FF9A76" fill-opacity=".72"/>
+        <rect class="grow g4" x="377" y="165" width="82" height="6" rx="3" fill="#FF9A76" fill-opacity=".34"/>
+        <rect class="grow g5" x="377" y="179" width="34" height="7" rx="3.5" fill="#FF9A76"/>
+      </g>
+      <!-- shine -->
+      <rect x="439" y="112" width="32" height="3" rx="1.5" fill="#FFD7C8" opacity=".8"/>
+    </g>
+  </g>
+
+  <!-- ░░ CARD 02 / AUTOMATION ░░ -->
+  <g transform="translate(612 48)">
+    <rect width="540" height="270" rx="22" fill="url(#cardFill)" stroke="#FFFFFF" stroke-opacity=".105"/>
+    <rect x="32" y="32" width="4" height="15" rx="2" fill="#FFD166"/>
+    <text x="46" y="44.5" class="mono" font-size="12" font-weight="600" letter-spacing="1.8" fill="#FFD166">MODULE 02 / AUTOMATION</text>
+    <text x="32" y="106" class="sans" font-size="36" font-weight="800" letter-spacing=".2" fill="#F4F8FE">Python</text>
+    <text x="32" y="145" class="sans" font-size="21" font-weight="700" fill="#FFD166">脚本 · 自动化与数据</text>
+    <text x="32" y="190" class="sans" font-size="17" fill="#A2B3CC">写自动化脚本，处理数据，</text>
+    <text x="32" y="218" class="sans" font-size="17" fill="#A2B3CC">把重复交给机器。</text>
+
+    <!-- a tiny terminal running a loop of its own -->
+    <g>
+      <circle cx="431" cy="136" r="100" fill="#FFD166" opacity=".035"/>
+      <rect x="353" y="78" width="156" height="118" rx="12" fill="#07101C" stroke="#FFD166" stroke-opacity=".48" stroke-width="1.4"/>
+      <line x1="354" y1="99" x2="508" y2="99" stroke="#FFD166" stroke-opacity=".2"/>
+      <circle cx="366" cy="88.5" r="2.4" fill="#FFD166"/>
+      <circle cx="374.5" cy="88.5" r="2.4" fill="#FFD166" opacity=".5"/>
+      <circle cx="383" cy="88.5" r="2.4" fill="#FFD166" opacity=".25"/>
+      <text x="402" y="92" class="mono" font-size="9" letter-spacing="1.1" fill="#FFD166" opacity=".62">python</text>
+      <text x="364" y="123" class="mono" font-size="12.2" font-weight="600" fill="#FFD166">while <tspan fill="#F0F4FB">curious:</tspan></text>
+      <text x="376" y="143" class="mono" font-size="12.2" fill="#F0F4FB">build(idea)</text>
+      <rect class="blink" x="463" y="132.5" width="6" height="13" rx="1" fill="#FFD166"/>
+      <text x="376" y="164" class="mono" font-size="11.8" fill="#7890AD">learn()  <tspan fill="#7890AD" opacity=".7"># repeat</tspan></text>
+      <text x="364" y="184" class="mono" font-size="11" fill="#FFD166" opacity=".55">$</text>
+      <rect x="376" y="177" width="36" height="4" rx="2" fill="#FFD166" opacity=".3"/>
+    </g>
+  </g>
+
+  <!-- ░░ CARD 03 / DATA ░░ -->
+  <g transform="translate(48 342)">
+    <rect width="540" height="270" rx="22" fill="url(#cardFill)" stroke="#FFFFFF" stroke-opacity=".105"/>
+    <rect x="32" y="32" width="4" height="15" rx="2" fill="#7EA6FF"/>
+    <text x="46" y="44.5" class="mono" font-size="12" font-weight="600" letter-spacing="1.8" fill="#7EA6FF">MODULE 03 / DATA</text>
+    <text x="32" y="106" class="sans" font-size="36" font-weight="800" letter-spacing=".2" fill="#F4F8FE">SQL</text>
+    <text x="32" y="145" class="sans" font-size="21" font-weight="700" fill="#7EA6FF">数据库 · 设计与查询</text>
+    <text x="32" y="190" class="sans" font-size="17" fill="#A2B3CC">理清表与表的关系，</text>
+    <text x="32" y="218" class="sans" font-size="17" fill="#A2B3CC">从数据里找到答案。</text>
+
+    <!-- a tiny result set being queried -->
+    <g>
+      <circle cx="431" cy="136" r="100" fill="#7EA6FF" opacity=".04"/>
+      <g clip-path="url(#tableClip)">
+        <rect x="357" y="81" width="148" height="114" fill="#0D192D"/>
+        <rect x="357" y="81" width="148" height="22" fill="#7EA6FF" fill-opacity=".15"/>
+        <rect class="scan" x="359" y="103" width="144" height="17" rx="3" fill="#7EA6FF" fill-opacity=".26"/>
+        <line x1="397" y1="81" x2="397" y2="195" stroke="#7EA6FF" stroke-opacity=".13"/>
+        <line x1="445" y1="81" x2="445" y2="195" stroke="#7EA6FF" stroke-opacity=".13"/>
+        <g stroke="#7EA6FF" stroke-opacity=".12">
+          <line x1="357" y1="103" x2="505" y2="103"/><line x1="357" y1="121" x2="505" y2="121"/>
+          <line x1="357" y1="139" x2="505" y2="139"/><line x1="357" y1="157" x2="505" y2="157"/>
+          <line x1="357" y1="175" x2="505" y2="175"/>
+        </g>
+        <g class="mono" font-size="9" letter-spacing=".6" fill="#8FB6FF">
+          <text x="365" y="95.5">id</text><text x="405" y="95.5">name</text><text x="453" y="95.5">state</text>
+        </g>
+        <g class="mono" font-size="10.5" fill="#B6CFF9">
+          <text x="365" y="115.5">01</text><text x="405" y="115.5">idea</text><text x="453" y="115.5" fill="#D9E8FF">new</text>
+          <text x="365" y="133.5">02</text><text x="405" y="133.5">build</text><text x="453" y="133.5" fill="#D9E8FF">run</text>
+          <text x="365" y="151.5">03</text><text x="405" y="151.5">debug</text><text x="453" y="151.5" fill="#D9E8FF">fix</text>
+          <text x="365" y="169.5">04</text><text x="405" y="169.5">test</text><text x="453" y="169.5" fill="#C8FF62">pass</text>
+          <text x="365" y="187.5">05</text><text x="405" y="187.5">ship</text><text x="453" y="187.5" fill="#C8FF62">done</text>
+        </g>
+      </g>
+      <rect x="357" y="81" width="148" height="114" rx="10" fill="none" stroke="#7EA6FF" stroke-opacity=".48" stroke-width="1.4"/>
+    </g>
+  </g>
+
+  <!-- ░░ CARD 04 / SYSTEMS ░░ -->
+  <g transform="translate(612 342)">
+    <rect width="540" height="270" rx="22" fill="url(#cardFill)" stroke="#FFFFFF" stroke-opacity=".105"/>
+    <rect x="32" y="32" width="4" height="15" rx="2" fill="#B69CFF"/>
+    <text x="46" y="44.5" class="mono" font-size="12" font-weight="600" letter-spacing="1.8" fill="#B69CFF">MODULE 04 / SYSTEMS</text>
+    <text x="32" y="106" class="sans" font-size="36" font-weight="800" letter-spacing=".2" fill="#F4F8FE">C</text>
+    <text x="32" y="145" class="sans" font-size="21" font-weight="700" fill="#B69CFF">底层 · 原理与基础</text>
+    <text x="32" y="190" class="sans" font-size="17" fill="#A2B3CC">从指针与内存出发，</text>
+    <text x="32" y="218" class="sans" font-size="17" fill="#A2B3CC">弄懂程序怎样真正运行。</text>
+
+    <!-- four bytes of memory, and a pointer that never sits still -->
+    <g>
+      <circle cx="431" cy="136" r="100" fill="#B69CFF" opacity=".035"/>
+      <g class="mono" text-anchor="middle" font-size="9.4" fill="#9D8DCF" letter-spacing=".3">
+        <text x="373" y="112">0x00</text><text x="412" y="112">0x01</text><text x="451" y="112">0x02</text><text x="490" y="112">0x03</text>
+      </g>
+      <g>
+        <rect x="356" y="122" width="34" height="40" rx="8" fill="#B69CFF" fill-opacity=".055" stroke="#B69CFF" stroke-opacity=".28" stroke-width="1.2"/>
+        <rect x="395" y="122" width="34" height="40" rx="8" fill="#B69CFF" fill-opacity=".055" stroke="#B69CFF" stroke-opacity=".28" stroke-width="1.2"/>
+        <rect x="434" y="122" width="34" height="40" rx="8" fill="#B69CFF" fill-opacity=".055" stroke="#B69CFF" stroke-opacity=".28" stroke-width="1.2"/>
+        <rect x="473" y="122" width="34" height="40" rx="8" fill="#B69CFF" fill-opacity=".055" stroke="#B69CFF" stroke-opacity=".28" stroke-width="1.2"/>
+      </g>
+      <g class="mono" text-anchor="middle" font-size="13.5" font-weight="600" fill="#E9E2FF">
+        <text x="373" y="147">3F</text><text x="412" y="147">A1</text><text x="451" y="147">00</text><text x="490" y="147">FF</text>
+      </g>
+      <g class="ptr">
+        <rect x="354" y="119" width="38" height="46" rx="10" fill="#B69CFF" fill-opacity=".13" stroke="#B69CFF" stroke-width="1.7"/>
+        <path d="M365 82H381L373 94Z" fill="#D8CCFF"/>
+        <line x1="373" y1="94" x2="373" y2="118" stroke="#D8CCFF" stroke-width="1.5" stroke-dasharray="2 3" stroke-linecap="round"/>
+      </g>
+      <text x="431" y="190" text-anchor="middle" class="mono" font-size="11.4" fill="#B69CFF" opacity=".8">char *p</text>
+    </g>
+  </g>
+
+  <!-- status bar -->
+  <line x1="48" y1="640" x2="1152" y2="640" stroke="#FFFFFF" stroke-opacity=".085"/>
+  <circle cx="69" cy="670" r="3.2" fill="#C8FF62"/>
+  <circle cx="69" cy="670" r="6" fill="#C8FF62" opacity=".13"/>
+  <text x="81" y="674" class="mono" font-size="11.5" font-weight="600" letter-spacing="2" fill="#7489A6">SKILL.LOADOUT</text>
+  <text x="1136" y="674" text-anchor="end" class="mono" font-size="11.5" letter-spacing="2" fill="#7489A6">STATUS: ALWAYS LEARNING</text>
+</svg>
